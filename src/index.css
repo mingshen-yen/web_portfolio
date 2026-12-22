@@ -730,11 +730,13 @@
     @apply font-sans text-[42px] md:text-5xl font-black leading-tight text-(--text-heading);
   }
 
-  /* The source is a 3:4 full-length shot; a 3:2 box keeps the middle band —
-     head through knees — and takes the trim off the top and bottom. Cropped
-     in CSS rather than in the file, so the framing stays adjustable. */
+  /* A 4:5 head-and-shoulders portrait, matching the source file's ratio. */
   .about__photo {
-    @apply mx-auto mt-8 w-full max-w-140 aspect-[3/2] rounded-sm object-cover object-center;
+    @apply mx-auto mt-8 w-full max-w-80 aspect-[4/5] rounded-sm object-cover object-center;
+  }
+
+  .about__summary {
+    @apply mx-auto mt-10 w-full max-w-160 text-xl md:text-base leading-loose text-(--text-body);
   }
 
   .about__identity {

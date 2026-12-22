@@ -1,9 +1,9 @@
 {
   "aboutMe": {
     "name": "銘萱",
-    "title": "資料研究 × 自然災害 × 內容創作",
-    "description": "研究地震與自然，用資料探索那些還沒有答案的問題。",
-    "image": "/images/aboutme_photo.jpg",
+    "title": "地球科學家 × 人工智慧應用 × 內容創作者",
+    "description": "透過資料數據研究地震與自然災害。",
+    "image": "/images/about-portrait.jpg",
     "skills": ["Python", "資料分析", "網頁開發"]
   },
   "story": [
@@ -34,13 +34,17 @@
       ]
     }
   ],
+  "summary": "地球物理學家，具備大規模科學資料分析、自動化資料處理流程與可重現研究軟體開發的研究經驗。熟悉以 Python 處理多來源的異質科學資料、資料品質控管、數值模擬與地震危害度評估。曾開發具自動化測試的開源科學軟體，並發表 7 篇同儕審查期刊論文。",
   "experience": [
     {
-      "title": "地球科學家/人工智慧應用顧問",
+      "title": "自由地球物理學家",
       "company": "自由工作者",
       "location": "德國波茨坦",
       "period": "2026-至今",
-      "descriptions": ["**地球物理・資料科學・AI 應用・數位解決方案・教育** "]
+      "descriptions": [
+        "**地殼應力模型：** 協助中央研究院研究人員建立台灣地殼應力模型，彙整重力與地震層析成像資料。",
+        "**機器學習：** 進行初步分析，並協助測試高斯過程等機器學習模型。"
+      ]
     },
     {
       "title": "客座研究員（兼職）",
@@ -49,7 +53,8 @@
       "period": "2025-2026",
       "descriptions": [
         "**研究：** 共同發表地震地動與地震危害度相關的同儕審查論文。",
-        "**進修：** 同時完成密集的 AI 軟體開發課程（WBS Coding School，2026）。"
+        "**進修：** 同時完成密集的 AI 軟體開發課程（WBS Coding School，2026）。",
+        "**網頁開發：** 以 React 與 Cloudflare 建置並部署這個全端個人作品集網站，整合前端、後端服務與雲端部署。"
       ]
     },
     {
@@ -58,10 +63,12 @@
       "location": "德國波茨坦",
       "period": "2019-2025",
       "descriptions": [
+        "**歐盟 URBASIS 計畫：** 參與歐盟 Horizon 2020 Marie Skłodowska-Curie 都市工程地震學計畫，運用大規模地震資料進行地震危害度建模。",
         "**歐陸尺度資料流程：** 以 Python 與 SQL 建立資料流程，將德國、義大利、法國與波蘭約 1,600 個測站、約 5,200 萬筆原始地震波形，整理成 22 萬筆通過品質控管的頻譜，以及含 6,135 個地震特徵的目錄。",
-        "**危害度建模：** 開發並驗證地震震源與地動尺度關係的物理與統計模型，成果用於校正歐洲地震危害度評估的地動模擬。",
-        "**訊號處理：** 為台灣、日本、紐西蘭、土耳其與歐洲的多網強震資料設計處理流程，指出以規模為基礎的模型會忽略具破壞性的近斷層地動在不同場址間的顯著差異。",
-        "**科學傳播與發表：** 向非專業與政策聽眾傳達危害度建模成果，共發表 7 篇同儕審查論文，其中 4 篇為第一作者。"
+        "**危害度建模：** 驗證地震震源特性與地動尺度關係的物理與統計模型，支援歐洲各地的地震危害度評估。",
+        "**訊號處理：** 開發訊號處理流程，整合全球多個地震網的強震資料，並辨識與危害度分析相關的特徵訊號。",
+        "**破裂模擬：** 進行以物理為基礎的地震破裂模擬，檢驗科學假說，並以觀測資料驗證模型預測。",
+        "**科學傳播與發表：** 透過報告與簡報向技術與政策領域的聽眾傳達研究成果，共發表 7 篇同儕審查論文，其中 4 篇為第一作者。"
       ]
     },
     {
@@ -76,7 +83,7 @@
     },
     {
       "title": "研究助理",
-      "company": "國立中央大學",
+      "company": "國立中央大學 Earthquake Disaster & Risk Evaluation and Management Center",
       "location": "台灣桃園",
       "period": "2016-2019",
       "descriptions": [
@@ -92,21 +99,20 @@
       "uni": "Universität Potsdam",
       "location": "德國",
       "period": "2019-2024",
-      "description": "EU Marie Skłodowska-Curie 研究員（URBASIS 計畫），以 magna cum laude 優等畢業。"
+      "description": "EU Marie Skłodowska-Curie 研究員（URBASIS 計畫），以 magna cum laude 優等畢業。論文：Earthquakes Source Parameters and Near-source Velocity Pulses Variabilities in the Context of Ground Motion Prediction"
     },
     {
       "degree": "地球物理學碩士",
       "uni": "國立中央大學",
       "location": "台灣",
       "period": "2014-2016",
-      "description": "GPA: 4.0/4.0"
+      "description": "論文：The source rupture analysis and 3D seismic wave simulations of the 1935 Hsinchu-Taichung Earthquake"
     },
     {
       "degree": "地球科學學士",
       "uni": "國立中央大學",
       "location": "台灣",
-      "period": "2010-2014",
-      "description": "GPA: 3.6/4.0"
+      "period": "2010-2014"
     }
   ],
   "publications": [
@@ -141,7 +147,7 @@
       "year": "2026"
     },
     {
-      "name": "AI Software Development",
+      "name": "AI Software Development, WBS Coding School",
       "year": "2026"
     },
     {
@@ -151,8 +157,27 @@
   ],
   "skills": [
     {
+      "category": "核心能力",
+      "items": [
+        "AI 輔助資料流程開發",
+        "統計與數值建模",
+        "時間序列資料分析",
+        "風險量化與不確定性分析",
+        "Python／科學計算",
+        "地理空間資料分析（GIS）",
+        "跨領域與國際合作",
+        "科學與資料品質控管"
+      ]
+    },
+    {
       "category": "程式語言",
-      "items": ["Python", "FORTRAN", "MATLAB", "SQL", "TypeScript"]
+      "items": [
+        "Python（pandas、NumPy、SciPy、ObsPy、pytest）",
+        "SQL",
+        "MATLAB",
+        "FORTRAN",
+        "TypeScript"
+      ]
     },
     {
       "category": "工具",

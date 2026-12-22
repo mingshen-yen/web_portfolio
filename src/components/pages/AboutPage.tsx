@@ -17,6 +17,7 @@ export const AboutPage = () => {
   const {
     aboutMe,
     story,
+    summary,
     experience,
     education,
     skills,
@@ -65,6 +66,7 @@ export const AboutPage = () => {
         <div className="divider">
           <span className="divider__label">{ui.about.background}</span>
         </div>
+        <p className="about__summary">{summary}</p>
       </section>
 
       <section className="section-block section-block--tight">

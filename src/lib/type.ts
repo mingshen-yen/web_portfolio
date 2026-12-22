@@ -44,6 +44,8 @@ export type AboutData = {
   };
   /** The personal opening; the CV arrays below are the professional half. */
   story: StoryBlock[];
+  /** Professional summary, opening the CV half. */
+  summary: string;
   experience: ExperienceItem[];
   education: EducationItem[];
   skills: SkillCategory[];
@@ -64,7 +66,7 @@ export type EducationItem = {
   uni: string;
   location: string;
   period: string;
-  description: string;
+  description?: string;
 };
 
 export type SkillCategory = {
